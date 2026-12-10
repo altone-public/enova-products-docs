@@ -6270,5 +6270,208 @@
     "Wersja": "26100103",
     "Status": "passed",
     "Data": "2026-11-24 12:52:07"
+  },
+  {
+    "Nazwa": "AltOne.BazaWiedzy",
+    "WersjaDLL": "2606.0.1.30000",
+    "Wersja": "26100104",
+    "Status": "passed",
+    "Data": "2026-12-10 15:59:23"
+  },
+  {
+    "Nazwa": "AltOne.KartyCzasuPracy",
+    "WersjaDLL": "2606.0.1.30003",
+    "Wersja": "26100104",
+    "Status": "passed",
+    "Data": "2026-12-10 15:59:22"
+  },
+  {
+    "Nazwa": "enova365",
+    "WersjaDLL": "2610.1.4",
+    "Wersja": "26100104",
+    "Status": "passed",
+    "Data": "2026-12-10 15:58:41"
+  },
+  {
+    "Nazwa": "AltOne.AkceptacjaRachunkowBankowych",
+    "WersjaDLL": "2606.0.1.20000",
+    "Wersja": "26100104",
+    "Status": "passed",
+    "Data": "2026-12-10 15:59:22"
+  },
+  {
+    "Nazwa": "AltOne.AnalizyExcelPlace",
+    "WersjaDLL": "2606.0.1.170001",
+    "Wersja": "26100104",
+    "Status": "passed",
+    "Data": "2026-12-10 15:58:42"
+  },
+  {
+    "Nazwa": "AltOne.B2B",
+    "WersjaDLL": "2606.0.1.40000",
+    "Wersja": "26100104",
+    "Status": "passed",
+    "Data": "2026-12-10 15:58:42"
+  },
+  {
+    "Nazwa": "AltOne.ChangeInfos",
+    "WersjaDLL": "2606.0.1.20000",
+    "Wersja": "26100104",
+    "Status": "passed",
+    "Data": "2026-12-10 15:58:42"
+  },
+  {
+    "Nazwa": "AltOne.Dashboard.Pulpity",
+    "WersjaDLL": "2606.0.1.20000",
+    "Wersja": "26100104",
+    "Status": "passed",
+    "Data": "2026-12-10 15:58:42"
+  },
+  {
+    "Nazwa": "AltOne.DataExchangeTable",
+    "WersjaDLL": "2606.0.1.100000",
+    "Wersja": "26100104",
+    "Status": "passed",
+    "Data": "2026-12-10 15:58:44"
+  },
+  {
+    "Nazwa": "AltOne.GrafikiPracy.Pulpity",
+    "WersjaDLL": "2606.0.1.40000",
+    "Wersja": "26100104",
+    "Status": "passed",
+    "Data": "2026-12-10 15:58:44"
+  },
+  {
+    "Nazwa": "AltOne.ImportDoETeczki",
+    "WersjaDLL": "2606.0.1.40000",
+    "Wersja": "26100104",
+    "Status": "passed",
+    "Data": "2026-12-10 15:58:45"
+  },
+  {
+    "Nazwa": "AltOne.ImportDokHandlowych",
+    "WersjaDLL": "2606.0.1.220101",
+    "Wersja": "26100104",
+    "Status": "passed",
+    "Data": "2026-12-10 15:58:46"
+  },
+  {
+    "Nazwa": "AltOne.LazyApproval",
+    "WersjaDLL": "2606.0.1.20000",
+    "Wersja": "26100104",
+    "Status": "passed",
+    "Data": "2026-12-10 15:58:55"
+  },
+  {
+    "Nazwa": "AltOne.ListyProjektowe",
+    "WersjaDLL": "2606.0.1.210000",
+    "Wersja": "26100104",
+    "Status": "passed",
+    "Data": "2026-12-10 15:58:56"
+  },
+  {
+    "Nazwa": "AltOne.PlanowaneNieobecnosci",
+    "WersjaDLL": "2606.0.1.20001",
+    "Wersja": "26100104",
+    "Status": "passed",
+    "Data": "2026-12-10 15:58:56"
+  },
+  {
+    "Nazwa": "AltOne.PotwierdzanieObecnosciPulpity",
+    "WersjaDLL": "2606.0.1.40000",
+    "Wersja": "26100104",
+    "Status": "passed",
+    "Data": "2026-12-10 15:58:56"
+  },
+  {
+    "Nazwa": "AltOne.PowiadomieniaOPlatnosciach",
+    "WersjaDLL": "2606.0.1.20000",
+    "Wersja": "26100104",
+    "Status": "passed",
+    "Data": "2026-12-10 15:58:56"
+  },
+  {
+    "Nazwa": "AltOne.ProduktODK",
+    "WersjaDLL": "2606.0.1.90101",
+    "Wersja": "26100104",
+    "Status": "passed",
+    "Data": "2026-12-10 15:59:14"
+  },
+  {
+    "Nazwa": "AltOne.Pulpity.Wizytowki",
+    "WersjaDLL": "2606.0.1.50000",
+    "Wersja": "26100104",
+    "Status": "passed",
+    "Data": "2026-12-10 15:59:15"
+  },
+  {
+    "Nazwa": "AltOne.TwoFactorAuth",
+    "WersjaDLL": "2606.0.1.30000",
+    "Wersja": "26100104",
+    "Status": "passed",
+    "Data": "2026-12-10 15:59:16"
+  },
+  {
+    "Nazwa": "AltOne.WebAPI.Core",
+    "WersjaDLL": "2606.0.1.80102",
+    "Wersja": "26100104",
+    "Status": "passed",
+    "Data": "2026-12-10 15:59:18"
+  },
+  {
+    "Nazwa": "AltOne.WebAPI.Motivizer",
+    "WersjaDLL": "2606.0.1.20000",
+    "Wersja": "26100104",
+    "Status": "passed",
+    "Data": "2026-12-10 15:59:18"
+  },
+  {
+    "Nazwa": "AltOne.WebAPI.ObslugaCzasuPracy",
+    "WersjaDLL": "2606.0.1.20001",
+    "Wersja": "26100104",
+    "Status": "passed",
+    "Data": "2026-12-10 15:59:19"
+  },
+  {
+    "Nazwa": "AltOne.WebAPI.ObslugaFakturHandlowych",
+    "WersjaDLL": "2606.0.1.30000",
+    "Wersja": "26100104",
+    "Status": "passed",
+    "Data": "2026-12-10 15:59:20"
+  },
+  {
+    "Nazwa": "AltOne.WebApi.ObslugaFakturKosztowych",
+    "WersjaDLL": "2606.0.1.40000",
+    "Wersja": "26100104",
+    "Status": "passed",
+    "Data": "2026-12-10 15:59:21"
+  },
+  {
+    "Nazwa": "AltOne.WebAPI.ObslugaKadrowa",
+    "WersjaDLL": "2606.0.1.20000",
+    "Wersja": "26100104",
+    "Status": "passed",
+    "Data": "2026-12-10 15:59:21"
+  },
+  {
+    "Nazwa": "AltOne.WielowymiarowyPodzialPlac",
+    "WersjaDLL": "2606.0.1.190005-Alfa",
+    "Wersja": "26100104",
+    "Status": "passed",
+    "Data": "2026-12-10 15:59:21"
+  },
+  {
+    "Nazwa": "AltOne.WnioskiPracownicze",
+    "WersjaDLL": "2606.0.1.30000",
+    "Wersja": "26100104",
+    "Status": "passed",
+    "Data": "2026-12-10 15:59:22"
+  },
+  {
+    "Nazwa": "AltOne.WebApi.DataExchangeTable",
+    "WersjaDLL": "2606.0.1.60100",
+    "Wersja": "26100104",
+    "Status": "passed",
+    "Data": "2026-12-10 15:59:22"
   }
 ]
