@@ -6,6 +6,14 @@
 
 | Produkt                               | Wersja dll      | Data testu       | Status |
 |---------------------------------------|-----------------|------------------|--------|
+| AltOne.WebAPI.ObslugaCzasuPracy       | 2606.0.1.20002  | 14.12.2026 14:13 | ✅      |
+| AltOne.WebAPI.Core                    | 2610.0.2.80102  | 14.12.2026 14:13 | ✅      |
+| AltOne.ProduktODK                     | 2606.0.1.90102  | 14.12.2026 14:13 | ✅      |
+| AltOne.PlanowaneNieobecnosci          | 2606.0.1.20002  | 14.12.2026 14:12 | ✅      |
+| AltOne.PotwierdzanieObecnosciPulpity  | 2606.0.1.40001  | 14.12.2026 14:12 | ✅      |
+| AltOne.PowiadomieniaOPlatnosciach     | 2610.0.2.20000  | 14.12.2026 14:12 | ✅      |
+| AltOne.ImportDokHandlowych            | 2610.0.2.220102 | 14.12.2026 14:12 | ✅      |
+| AltOne.Dashboard.Pulpity              | 2610.0.2.20100  | 14.12.2026 14:12 | ✅      |
 | AltOne.BazaWiedzy                     | 2606.0.1.30000  | 14.12.2026 14:03 | ✅      |
 | AltOne.AkceptacjaRachunkowBankowych   | 2606.0.1.20000  | 14.12.2026 14:03 | ✅      |
 | AltOne.KartyCzasuPracy                | 2606.0.1.30003  | 14.12.2026 14:03 | ✅      |
@@ -15,23 +23,15 @@
 | AltOne.WnioskiPracownicze             | 2606.0.1.30000  | 14.12.2026 14:03 | ✅      |
 | AltOne.WebApi.ObslugaFakturKosztowych | 2606.0.1.40000  | 14.12.2026 14:03 | ✅      |
 | AltOne.WebAPI.ObslugaFakturHandlowych | 2606.0.1.30000  | 14.12.2026 14:03 | ✅      |
-| AltOne.WebAPI.ObslugaCzasuPracy       | 2606.0.1.20001  | 14.12.2026 14:02 | ✅      |
 | AltOne.WebAPI.Motivizer               | 2606.0.1.20000  | 14.12.2026 14:02 | ✅      |
-| AltOne.WebAPI.Core                    | 2606.0.1.80102  | 14.12.2026 14:02 | ✅      |
 | AltOne.TwoFactorAuth                  | 2606.0.1.30000  | 14.12.2026 14:02 | ✅      |
 | AltOne.Pulpity.Wizytowki              | 2606.0.1.50000  | 14.12.2026 14:02 | ✅      |
-| AltOne.ProduktODK                     | 2606.0.1.90101  | 14.12.2026 14:02 | ✅      |
-| AltOne.PowiadomieniaOPlatnosciach     | 2606.0.1.20000  | 14.12.2026 14:02 | ✅      |
 | AltOne.ListyProjektowe                | 2606.0.1.210000 | 14.12.2026 14:02 | ✅      |
-| AltOne.PlanowaneNieobecnosci          | 2606.0.1.20001  | 14.12.2026 14:02 | ✅      |
-| AltOne.PotwierdzanieObecnosciPulpity  | 2606.0.1.40000  | 14.12.2026 14:02 | ✅      |
 | AltOne.LazyApproval                   | 2606.0.1.20000  | 14.12.2026 14:02 | ✅      |
-| AltOne.ImportDokHandlowych            | 2606.0.1.220101 | 14.12.2026 14:02 | ✅      |
 | AltOne.GrafikiPracy.Pulpity           | 2606.0.1.40000  | 14.12.2026 14:02 | ✅      |
 | AltOne.ImportDoETeczki                | 2606.0.1.40000  | 14.12.2026 14:02 | ✅      |
 | AltOne.DataExchangeTable              | 2606.0.1.100000 | 14.12.2026 14:02 | ✅      |
 | AltOne.ChangeInfos                    | 2606.0.1.20000  | 14.12.2026 14:02 | ✅      |
-| AltOne.Dashboard.Pulpity              | 2606.0.1.20000  | 14.12.2026 14:02 | ✅      |
 | AltOne.AnalizyExcelPlace              | 2606.0.1.170001 | 14.12.2026 14:02 | ✅      |
 | AltOne.B2B                            | 2606.0.1.40000  | 14.12.2026 14:02 | ✅      |
 | enova365                              | 2612.0.0        | 14.12.2026 14:02 | ✅      |

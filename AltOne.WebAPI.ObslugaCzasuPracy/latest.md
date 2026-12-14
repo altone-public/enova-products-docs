@@ -6,6 +6,7 @@
 
 | Produkt                         | Wersja dll     | Data testu       | Status |
 |---------------------------------|----------------|------------------|--------|
+| AltOne.WebAPI.ObslugaCzasuPracy | 2606.0.1.20002 | 14.12.2026 14:13 | ✅      |
 | AltOne.WebAPI.ObslugaCzasuPracy | 2606.0.1.20001 | 14.12.2026 14:02 | ✅      |
 
 ### enova365 2610.1.4

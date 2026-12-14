@@ -222,5 +222,12 @@
     "Wersja": "26120000",
     "Status": "passed",
     "Data": "2026-12-14 14:02:30"
+  },
+  {
+    "Nazwa": "AltOne.ImportDokHandlowych",
+    "WersjaDLL": "2610.0.2.220102",
+    "Wersja": "26120000",
+    "Status": "passed",
+    "Data": "2026-12-14 14:12:48"
   }
 ]

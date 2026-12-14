@@ -6676,5 +6676,61 @@
     "Wersja": "26120000",
     "Status": "passed",
     "Data": "2026-12-14 14:03:04"
+  },
+  {
+    "Nazwa": "AltOne.Dashboard.Pulpity",
+    "WersjaDLL": "2610.0.2.20100",
+    "Wersja": "26120000",
+    "Status": "passed",
+    "Data": "2026-12-14 14:12:45"
+  },
+  {
+    "Nazwa": "AltOne.ImportDokHandlowych",
+    "WersjaDLL": "2610.0.2.220102",
+    "Wersja": "26120000",
+    "Status": "passed",
+    "Data": "2026-12-14 14:12:48"
+  },
+  {
+    "Nazwa": "AltOne.PlanowaneNieobecnosci",
+    "WersjaDLL": "2606.0.1.20002",
+    "Wersja": "26120000",
+    "Status": "passed",
+    "Data": "2026-12-14 14:12:54"
+  },
+  {
+    "Nazwa": "AltOne.PotwierdzanieObecnosciPulpity",
+    "WersjaDLL": "2606.0.1.40001",
+    "Wersja": "26120000",
+    "Status": "passed",
+    "Data": "2026-12-14 14:12:54"
+  },
+  {
+    "Nazwa": "AltOne.PowiadomieniaOPlatnosciach",
+    "WersjaDLL": "2610.0.2.20000",
+    "Wersja": "26120000",
+    "Status": "passed",
+    "Data": "2026-12-14 14:12:54"
+  },
+  {
+    "Nazwa": "AltOne.ProduktODK",
+    "WersjaDLL": "2606.0.1.90102",
+    "Wersja": "26120000",
+    "Status": "passed",
+    "Data": "2026-12-14 14:13:10"
+  },
+  {
+    "Nazwa": "AltOne.WebAPI.Core",
+    "WersjaDLL": "2610.0.2.80102",
+    "Wersja": "26120000",
+    "Status": "passed",
+    "Data": "2026-12-14 14:13:13"
+  },
+  {
+    "Nazwa": "AltOne.WebAPI.ObslugaCzasuPracy",
+    "WersjaDLL": "2606.0.1.20002",
+    "Wersja": "26120000",
+    "Status": "passed",
+    "Data": "2026-12-14 14:13:14"
   }
 ]

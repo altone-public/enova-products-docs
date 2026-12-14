@@ -6,6 +6,7 @@
 
 | Produkt                    | Wersja dll      | Data testu       | Status |
 |----------------------------|-----------------|------------------|--------|
+| AltOne.ImportDokHandlowych | 2610.0.2.220102 | 14.12.2026 14:12 | ✅      |
 | AltOne.ImportDokHandlowych | 2606.0.1.220101 | 14.12.2026 14:02 | ✅      |
 
 ### enova365 2610.1.4

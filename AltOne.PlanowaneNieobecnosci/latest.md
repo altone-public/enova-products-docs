@@ -6,6 +6,7 @@
 
 | Produkt                      | Wersja dll     | Data testu       | Status |
 |------------------------------|----------------|------------------|--------|
+| AltOne.PlanowaneNieobecnosci | 2606.0.1.20002 | 14.12.2026 14:12 | ✅      |
 | AltOne.PlanowaneNieobecnosci | 2606.0.1.20001 | 14.12.2026 14:02 | ✅      |
 
 ### enova365 2610.1.4

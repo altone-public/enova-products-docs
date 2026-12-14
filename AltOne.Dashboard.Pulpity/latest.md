@@ -6,6 +6,7 @@
 
 | Produkt                  | Wersja dll     | Data testu       | Status |
 |--------------------------|----------------|------------------|--------|
+| AltOne.Dashboard.Pulpity | 2610.0.2.20100 | 14.12.2026 14:12 | ✅      |
 | AltOne.Dashboard.Pulpity | 2606.0.1.20000 | 14.12.2026 14:02 | ✅      |
 
 ### enova365 2610.1.4

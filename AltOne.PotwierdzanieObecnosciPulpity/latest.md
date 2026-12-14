@@ -6,6 +6,7 @@
 
 | Produkt                              | Wersja dll     | Data testu       | Status |
 |--------------------------------------|----------------|------------------|--------|
+| AltOne.PotwierdzanieObecnosciPulpity | 2606.0.1.40001 | 14.12.2026 14:12 | ✅      |
 | AltOne.PotwierdzanieObecnosciPulpity | 2606.0.1.40000 | 14.12.2026 14:02 | ✅      |
 
 ### enova365 2610.1.4

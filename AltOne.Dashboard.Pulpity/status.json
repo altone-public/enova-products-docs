@@ -236,5 +236,12 @@
     "Wersja": "26120000",
     "Status": "passed",
     "Data": "2026-12-14 14:02:24"
+  },
+  {
+    "Nazwa": "AltOne.Dashboard.Pulpity",
+    "WersjaDLL": "2610.0.2.20100",
+    "Wersja": "26120000",
+    "Status": "passed",
+    "Data": "2026-12-14 14:12:45"
   }
 ]
