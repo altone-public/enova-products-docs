@@ -243,5 +243,12 @@
     "Wersja": "26100104",
     "Status": "passed",
     "Data": "2026-12-10 15:59:20"
+  },
+  {
+    "Nazwa": "AltOne.WebAPI.ObslugaFakturHandlowych",
+    "WersjaDLL": "2606.0.1.30000",
+    "Wersja": "26120000",
+    "Status": "passed",
+    "Data": "2026-12-14 14:03:01"
   }
 ]

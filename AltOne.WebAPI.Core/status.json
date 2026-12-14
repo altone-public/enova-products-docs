@@ -250,5 +250,12 @@
     "Wersja": "26100104",
     "Status": "passed",
     "Data": "2026-12-10 15:59:18"
+  },
+  {
+    "Nazwa": "AltOne.WebAPI.Core",
+    "WersjaDLL": "2606.0.1.80102",
+    "Wersja": "26120000",
+    "Status": "passed",
+    "Data": "2026-12-14 14:02:57"
   }
 ]

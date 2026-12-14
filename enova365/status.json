@@ -201,5 +201,12 @@
     "Wersja": "26100104",
     "Status": "passed",
     "Data": "2026-12-10 15:58:41"
+  },
+  {
+    "Nazwa": "enova365",
+    "WersjaDLL": "2612.0.0",
+    "Wersja": "26120000",
+    "Status": "passed",
+    "Data": "2026-12-14 14:02:18"
   }
 ]
